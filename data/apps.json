@@ -602,7 +602,7 @@
     "store": "google_play",
     "store_name": "Google Play",
     "icon_url": "https://play-lh.googleusercontent.com/N9aNO-rd8PpW6yePa8hSsCvUiYUtD7NrXjO9gKeXxT3OKYVh9kAgOPfSgCGivWZ_4tgnKdVHspbflDRw26xr4Xs",
-    "description": "💸 Butuh pinjaman cepat dan aman? Aplikasi kami menawarklan solusi pinjaman uang online yang terpercaya — terdaftar di OJK (Izin OJK: KEP-3/D.05/2021) — yang memungkinkan Anda mengajukan secara online ",
+    "description": "💸 Butuh pinjaman cepat dan aman? Aplikasi kami menawarkan solusi pinjaman uang online yang terpercaya — terdaftar di OJK (Izin OJK: KEP-3/D.05/2021) — yang memungkinkan Anda mengajukan secara online d",
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
@@ -1114,7 +1114,7 @@
     "store": "google_play",
     "store_name": "Google Play",
     "icon_url": "https://play-lh.googleusercontent.com/SWVXQWEglMSnfrOi-gmteDq9vy1NVTfmHwzKGAGnY0efVDQxEcA3SEz5QqkNfzycNatH-WgQ5v4sfppeIyDT",
-    "description": "Daira – Your trusted online cash loan.\r\n\r\nAs a licensed Lending Platform, we provide fast, convenient and easy loan process with flexible repayment options. Apply anytime to meet your urgent financial",
+    "description": "Daira – Instant Cash Loan & Pay Later\r\nOne app for all the ways you pay: get an online cash loan in minutes for urgent needs, buy a smartphone in easy instalments at a partner store. As a licensed len",
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
@@ -16411,6 +16411,22 @@
     "store_name": "Google Play",
     "icon_url": "https://play-lh.googleusercontent.com/BLKT-fp3ulixWXJ394hrTCQMtQLCnh_uWhx3nzVBZMXHOyf0-mgZB0x6RufuOYQBrmM6e8pZNzbQPayUs_tZdVM",
     "description": "Meri Cash flow based micro lending solution is aimed towards the Micro-Small-Medium Enterprises (MSME’s) who wants to request loan for their enterprise. The platform is user-friendly, ‘quick to learn’",
+    "app_store_url": "",
+    "chinese_parent": "",
+    "parent_relation": ""
+  },
+  {
+    "id": "com.loans.renmoneyloan",
+    "name": "(Ren Money) Loan App SIM",
+    "developer": "KARYADI DEVS",
+    "country_code": "AU",
+    "country_name": "澳大利亚",
+    "industry": "credit",
+    "industry_name": "信贷",
+    "store": "google_play",
+    "store_name": "Google Play",
+    "icon_url": "https://play-lh.googleusercontent.com/RnhvHf1EHO6O6wJY3F7dOwC567MUbqZqlcuiTdXG1HfOhJvh5SFOmq3Etp0tYhJmxKSsJHUi-0p_5XGypVdf",
+    "description": "Renmoney Loan is a loan simulation, calculator and complete guide about Renmoney personal loans in Nigeria.\r\n\r\nRen Money Loan is not an official representative of Renmoney and is not affiliated with, ",
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
