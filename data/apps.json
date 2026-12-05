@@ -9049,8 +9049,8 @@
     "industry_name": "理财",
     "store": "google_play",
     "store_name": "Google Play",
-    "icon_url": "https://play-lh.googleusercontent.com/YS6-5LOAs0jGFFHS8vg1n9WyMQhb3riYO9cwM8gu_T_Ld_LKXDQmZxNw6d3-sSnPy_HK0u_cHF6PbiCbY5r3AA",
-    "description": "Ranked as the No. 1 Bank in the Philippines in Forbes’ World’s Best Banks 2026, MariBank PH (formerly SeaBank PH) is now a BSP-licensed digital bank offering simple, reliable, and rewarding ways to sa",
+    "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphYFMjtagVOwv6J0T37pe66zBgWr9zbJaYgoPgWJfMP4Ycejf2A19T-vDpWCu5tb3mGFXkDYFeaOhsvkUPYQlpiXfhdJOVI",
+    "description": "Ranked as the Best Bank in the Philippines in Forbes’ World’s Best Banks 2026 list, MariBank PH (formerly SeaBank PH) is now a BSP-licensed digital bank offering simple, reliable, and rewarding ways t",
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
@@ -16354,7 +16354,7 @@
   {
     "id": "com.easyloan.emicalculator.loantools",
     "name": "EasyLoan - Loan EMI Calculator",
-    "developer": "VTF Apps Studio",
+    "developer": "Delta Dome",
     "country_code": "PK",
     "country_name": "巴基斯坦",
     "industry": "credit",
