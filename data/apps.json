@@ -4058,7 +4058,7 @@
     "store": "google_play",
     "store_name": "Google Play",
     "icon_url": "https://play-lh.googleusercontent.com/pyd3hYcSNZksg7oEd9AjeALNlROuZ8YNDxh9LxZq9OIS6ZLCm-0v3zUC_Lr853qecp1YIyETblf7qH56dUsrqg",
-    "description": "Elige préstamos de $1,000 a $50,000 pesos 💰 con plazos de 91 a 360 días. MexiCash es una plataforma en línea segura y fácil de usar que ya cuenta con más de 1 millón de descargas. 🥇🥇🥇\r\n\r\nPasos para so",
+    "description": "Elige préstamos de $1,000 a $50,000 pesos 💰 con plazos de 91 a 360 días. MexiCash es una plataforma en línea segura y fácil de usar. 🥇🥇🥇\r\n\r\nPasos para solicitar tu préstamo:\r\n1. Llena tus datos básico",
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
@@ -11898,7 +11898,7 @@
     "store": "google_play",
     "store_name": "Google Play",
     "icon_url": "https://play-lh.googleusercontent.com/hS8GhVWzlxuIhD86K-QqwQHnBa86RITM4qxhW3ynHF5QJDGZP9r1p9gbVGYDeFmwkzcLnF69YSf_5tfT7dMwj6Q",
-    "description": "Presta Rápido: Préstamos rápidos y seguros\r\nPresta Rápido se compromete a ofrecer un servicio de préstamos sencillo y confiable. Desde aprobaciones rápidas y montos flexibles hasta la máxima seguridad",
+    "description": "Presta Rápido: Préstamos rápidos y seguros\r\n\r\nSobre Presta Rápido\r\nPresta Rápido se compromete a ofrecer un servicio de préstamos sencillo, rápido y confiable. Desde aprobaciones ágiles y montos flexi",
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
@@ -16475,6 +16475,22 @@
     "store_name": "Google Play",
     "icon_url": "https://play-lh.googleusercontent.com/-Sx2_3SAnm-_Y0Wjjlg_Yt_zwvmC8-5a29oxKROoSGGAwObXcsxAzajRLpmZu74dJcDycVr-i9-Y89zOdS5kFw",
     "description": "Manage your accounts safely and securely with the M&S Bank app. With a range of helpful features, it’s a convenient way to keep track of your M&S Credit Card, Everyday Savings Account and Personal Loa",
+    "app_store_url": "",
+    "chinese_parent": "",
+    "parent_relation": ""
+  },
+  {
+    "id": "mx.com.asinnovatec.presta",
+    "name": "Presta Peso: rápido y seguro",
+    "developer": "AS Innovatec, S.A. de C.V.",
+    "country_code": "MX",
+    "country_name": "墨西哥",
+    "industry": "finance",
+    "industry_name": "理财",
+    "store": "google_play",
+    "store_name": "Google Play",
+    "icon_url": "https://play-lh.googleusercontent.com/dazO1OjzZgKWq98Y8P9IOXL2ahZ1u6rJp2M1HgPDoxWgN011OphD-5327WeK9bMA_6LkWCzRceBJl9357Vx2ew",
+    "description": "Presta Peso es una aplicación diseñada para ofrecerle préstamos personales rápidos, transparentes y seguros, sin trámites complicados ni documentación física.\r\n\r\nI. Ventajas\r\n- 100% en línea: Solicite",
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
