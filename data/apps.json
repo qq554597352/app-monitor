@@ -16494,5 +16494,21 @@
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
+  },
+  {
+    "id": "my.aha.neo.app",
+    "name": "AHA: Smart Personal Financing",
+    "developer": "Wawasan Cojaya Sdn Bhd",
+    "country_code": "MY",
+    "country_name": "马来西亚",
+    "industry": "finance",
+    "industry_name": "理财",
+    "store": "google_play",
+    "store_name": "Google Play",
+    "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphZt_jCLf0cTmDwjLN_22VGa3gLdUA1oJmFreyqG5kjOCZI3wQ6EUt2ngEAMkRuKDU0Kt1ACEI4JBOPgYdjfUvMBjzgG2g",
+    "description": "AHA is a Shariah-compliant personal financing app designed to help Malaysians manage their everyday financial needs. With AHA Smart Financing, you can access financing of up to RM20,000.\r\n\r\n\r\nWhy Choo",
+    "app_store_url": "",
+    "chinese_parent": "",
+    "parent_relation": ""
   }
 ]
