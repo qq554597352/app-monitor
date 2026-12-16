@@ -121,7 +121,7 @@
     "industry_name": "信贷",
     "store": "google_play",
     "store_name": "Google Play",
-    "icon_url": "https://play-lh.googleusercontent.com/kuHvI8Yix68o6ChBziCW974k6-2m9XgABl7VQKpw4A77Fx53QlHcDxurNjcFabby2aLvKdlVB-LBcMSkg1BiTA",
+    "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphaH78fCpUjDBrpomESwnHf2RgClQ67Mdg3DHWz0sjnzsgJ-B18hCqNnByZNm2F6IDDJgkeh2yzGzpwgeSU4ccwfkbdPukRK",
     "description": "🌟 Tekcash – Your Trusted Online Lending Partner in the Philippines! 🌟\r\nNeed a fast cash loan? Tekcash provides reliable online loans in the Philippines. We are committed to providing secure, convenien",
     "app_store_url": "",
     "chinese_parent": "",
@@ -897,7 +897,7 @@
   },
   {
     "id": "id.co.myhomecredit",
-    "name": "Home Credit-Pinjaman & Kredit",
+    "name": "BISA! by Home Credit",
     "developer": "PT Home Credit Indonesia",
     "country_code": "ID",
     "country_name": "印尼",
@@ -905,8 +905,8 @@
     "industry_name": "信贷",
     "store": "google_play",
     "store_name": "Google Play",
-    "icon_url": "https://play-lh.googleusercontent.com/LS2Y02yGww818IEolpgALGr0KJJOrqGUJtPVsFIo0oR4jH5JS5c-UnJUbH2YtU2cFdqLfOqjV5sJFRvJXq260g",
-    "description": "Pas momen-momen akhir tahun ini, keperluan pasti numpuk. Untungnya, selalu ada peluang buatmu di Home Credit 🎉\r\n\r\nGak pakai ambil ribet, #JadiBisa peluang menabung secara praktis. Ada pembiayaan baran",
+    "icon_url": "https://play-lh.googleusercontent.com/Yu3-T6ZaStkVScyyJjy4x3prc1l4B4cAwk_PnUFcPZwEm3s0HfJ070DU92Z2AaowpkmzyHzbrH3f4WGxM2PF",
+    "description": "Hai, Sobaaat! Selamat datang di laman Home Credit Indonesia, berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK). Baru buatmu, ada BISA!\r\n \r\nBISA diandelin buat bawa pulang barang incaran, mulai dar",
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
@@ -1122,7 +1122,7 @@
   {
     "id": "com.creditcat.tech.app",
     "name": "SmartQarza-Safe easy cash loan",
-    "developer": "Gold Lion Financials (Private) Limited",
+    "developer": "GOLD LION FINANCIALS (PRIVATE) LIMITED",
     "country_code": "PK",
     "country_name": "巴基斯坦",
     "industry": "credit",
@@ -9154,7 +9154,7 @@
   {
     "id": "com.foriqarz.cash.online.easy",
     "name": "ForiQarz",
-    "developer": "FOREMOST FINANCIAL SERVICES PRIVATE LIMITED",
+    "developer": "FOREMOST FINANCIAL SERVICES ( PRIVATE ) LIMITED",
     "country_code": "PK",
     "country_name": "巴基斯坦",
     "industry": "credit",
@@ -16138,7 +16138,7 @@
     "store": "google_play",
     "store_name": "Google Play",
     "icon_url": "https://play-lh.googleusercontent.com/qEAdmMSjbmXQzlPwnKwt7zIeLQJKhbNLu1--20WhYgW9PpSbSe7VKQvoLwH1S6Z7d2VMDct2GTX5NBxt0sjt",
-    "description": "EMI calculator, loan calculator, SIP and mutual fund calculator, FD calculator and income tax calculator – 23 calculators in one app, in English or Hindi.\r\n\r\nWork out your home loan, car loan or perso",
+    "description": "Loan EMI calculator with no ads and no pop-ups. See your EMI, total interest and the full schedule in seconds, find out how much a prepayment saves, check how much loan you can get, compare loan offer",
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
@@ -16539,6 +16539,22 @@
     "store_name": "Google Play",
     "icon_url": "https://play-lh.googleusercontent.com/pgO_bUqux2K_WoduT4WlSBQeLiFWDUMElk4EWCGEfjeeL2Qix56wTqEfEPQEUYDdy-hANn-WM1GxGOok3zqL-w",
     "description": "Whatever your needs are, with Ready loans it's easy to apply for a small cash loan.\r\n\r\nEasy, Fast and Convenient\r\n\r\nCan’t wait for your loan? Get a loan as quickly as possible with our simple and hass",
+    "app_store_url": "",
+    "chinese_parent": "",
+    "parent_relation": ""
+  },
+  {
+    "id": "com.app.EasyLoan.EmiLoancalculator",
+    "name": "EasyLoan - Loan EMI Calculator",
+    "developer": "Brahmonix",
+    "country_code": "PK",
+    "country_name": "巴基斯坦",
+    "industry": "credit",
+    "industry_name": "信贷",
+    "store": "google_play",
+    "store_name": "Google Play",
+    "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphabvPGPgZ_Cork5bONjHbBZjB8On5NNXR5ikuByHpyzC_gBIIwsz81huA0ySECpr1kMoN0OfqDWA1cItJQiS3awFAeDAw",
+    "description": "Plan your finances with ease using the Easyloan EMI Calculator! This simple and convenient tool helps you estimate your monthly loan payments and make informed financial decisions. Just enter your loa",
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
