@@ -16638,5 +16638,37 @@
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
+  },
+  {
+    "id": "my.financing.loan.lppsa",
+    "name": "LPPSA MyFinancing",
+    "developer": "LPPSA Mobile Team",
+    "country_code": "MY",
+    "country_name": "马来西亚",
+    "industry": "credit",
+    "industry_name": "信贷",
+    "store": "google_play",
+    "store_name": "Google Play",
+    "icon_url": "https://play-lh.googleusercontent.com/vq8ZWeEi8dQaI0sEq1rrVlq8-5hR6Kk9ysfvIryO46CekX5zv7yTVkRzJ61sWiJZBlP8HyKO3L9RZBZYMMFJEw",
+    "description": "The LPPSA MyFinancing application is a new innovation introduced by the Public Sector Housing Authority (LPPSA) to provide applicants and lenders with LPPSA access to the latest information:\r\n\r\n1. Cur",
+    "app_store_url": "",
+    "chinese_parent": "",
+    "parent_relation": ""
+  },
+  {
+    "id": "com.icicibank.imbinternational",
+    "name": "iMobile Global",
+    "developer": "ICICI Bank Ltd.",
+    "country_code": "GB",
+    "country_name": "英国",
+    "industry": "finance",
+    "industry_name": "理财",
+    "store": "google_play",
+    "store_name": "Google Play",
+    "icon_url": "https://play-lh.googleusercontent.com/rjagxEoS_W4y39AlH8SqB9RPWAPInBu_pvFVJxT6fHyI3I_fJm-MDf5KFD9sudlBEOx5kVJk6XTB9JQhrKAh",
+    "description": "iMobile Global is ICICI Bank's official international mobile banking app for customers of ICICI Bank in the United Kingdom, Bahrain and GIFT City. One secure app, a consistent experience, wherever you",
+    "app_store_url": "",
+    "chinese_parent": "",
+    "parent_relation": ""
   }
 ]
