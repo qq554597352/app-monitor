@@ -793,7 +793,7 @@
     "industry_name": "信贷",
     "store": "google_play",
     "store_name": "Google Play",
-    "icon_url": "https://play-lh.googleusercontent.com/RebrMCwafdD1mB-2t9AT2Aj2-_pERUw2jqzxDk6H9UebK02-4k8ji6tQUr6I8qt8ca_ii2mudWJv2ea6jNzjOA",
+    "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphb7kKgX3dE1gpjX6AE8UOMQuOWpA9f0cDGziYv7w4UvHYsOjRr5nV6bWah2qyH7CFYDFlfP_hLwne46RprJD99S_KzIVjYn",
     "description": "Indosaku-Pinjaman Cicilan Uang\r\nIndosaku telah berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK).\r\n\r\n🎉🎉🎉 Indosaku adalah aplikasi pinjaman online tanpa jaminan. Anda dapat meminjam uang tunai hing",
     "app_store_url": "",
     "chinese_parent": "",
@@ -2794,7 +2794,7 @@
     "store": "google_play",
     "store_name": "Google Play",
     "icon_url": "https://play-lh.googleusercontent.com/RVmDgWgnXxRsADaMS1fQ2M1VysSJhmnXE0dNwGm1Snx0PlP12S1OU6aTGshy-GSXixpKpWkK8-Z302HMoI7ShA",
-    "description": "Direct Loan — Global OFW Loan is a trusted and convenient online peso loan app designed for Filipinos living and working abroad. Get fast and secure access to peso loans wherever you are.\r\n\r\nNow avail",
+    "description": "Direct Loan Global – Peso Loans for OFWs, Anywhere in the World\r\nCompany Details:\r\n- COMPANY NAME: iDIRECT FINANCE COMPANY INC. Doing business under the name and style of Direct Loan\r\n- COMPANY REG. N",
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
@@ -4138,7 +4138,7 @@
     "store": "google_play",
     "store_name": "Google Play",
     "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphbednBGXp7ugo6hh235aoqdygbyYSsUGFSsFT1yMEUv4t1n7OI_CUXihbD2wiqr_AEKXwXoryvTWWeCf-wLT-8XOsTwZg",
-    "description": "💵 Credmex te ofrece préstamos personales seguros y rápidos. Solicita desde $2,000 hasta $50,000 y recibe tu dinero el mismo día. Sin pagos por adelantado ni comisiones.\r\n¿Por qué debes elegir Credmex?",
+    "description": "💵 Credmex te ofrece préstamos personales seguros y rápidos. Solicita desde $2,000 hasta $50,000 y recibe tu dinero el mismo día. Sin pagos por adelantado ni comisiones.\r\n\r\n¿Por qué debes elegir Credme",
     "app_store_url": "",
     "chinese_parent": "瓴岳科技（Fintopia，洋钱罐母公司）",
     "parent_relation": "全资子公司"
@@ -16394,7 +16394,7 @@
     "store": "google_play",
     "store_name": "Google Play",
     "icon_url": "https://play-lh.googleusercontent.com/RvpE533B0sMT-ubUjg_aDUYtpj8yeWx9tI_aOMuRAatzRs6cIsh57zqvEd17HL2Yt3JCPVmsU-M5LcNnKLkh16w",
-    "description": "reditOK - Pinjaman online cepat cair tanpa jaminan yang berizin dan diawasi OJK. Ajukan pinjaman uang tunai secara online dengan KTP dan data diri Anda, limit tinggi hingga Rp80.000.000, bunga rendah,",
+    "description": "KreditOK - Pinjaman online cepat cair tanpa jaminan yang berizin dan diawasi OJK. Ajukan pinjaman uang tunai secara online dengan KTP dan data diri Anda, limit tinggi hingga Rp80.000.000, bunga rendah",
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
@@ -16667,6 +16667,22 @@
     "store_name": "Google Play",
     "icon_url": "https://play-lh.googleusercontent.com/rjagxEoS_W4y39AlH8SqB9RPWAPInBu_pvFVJxT6fHyI3I_fJm-MDf5KFD9sudlBEOx5kVJk6XTB9JQhrKAh",
     "description": "iMobile Global is ICICI Bank's official international mobile banking app for customers of ICICI Bank in the United Kingdom, Bahrain and GIFT City. One secure app, a consistent experience, wherever you",
+    "app_store_url": "",
+    "chinese_parent": "",
+    "parent_relation": ""
+  },
+  {
+    "id": "com.wabimicroloan.awash",
+    "name": "Meri Micro Loan",
+    "developer": "Awash Mobile",
+    "country_code": "AU",
+    "country_name": "澳大利亚",
+    "industry": "credit",
+    "industry_name": "信贷",
+    "store": "google_play",
+    "store_name": "Google Play",
+    "icon_url": "https://play-lh.googleusercontent.com/BLKT-fp3ulixWXJ394hrTCQMtQLCnh_uWhx3nzVBZMXHOyf0-mgZB0x6RufuOYQBrmM6e8pZNzbQPayUs_tZdVM",
+    "description": "Meri Cash flow based micro lending solution is aimed towards the Micro-Small-Medium Enterprises (MSME’s) who wants to request loan for their enterprise. The platform is user-friendly, ‘quick to learn’",
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
