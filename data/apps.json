@@ -129,7 +129,7 @@
   },
   {
     "id": "ph.bigloan.mobile",
-    "name": "Big Loan",
+    "name": "Big Loan: online loan app PH",
     "developer": "FINGERTIP FINANCE CORP.",
     "country_code": "PH",
     "country_name": "菲律宾",
@@ -137,8 +137,8 @@
     "industry_name": "信贷",
     "store": "google_play",
     "store_name": "Google Play",
-    "icon_url": "https://play-lh.googleusercontent.com/K5aLTp-9gul5cBBXry8NYmfaRwHsmWuMpBUICXYslCAWnrdAM5AP9TNQxbpUPVJ0QFQ",
-    "description": "Big Loan is the loan online app and lending peso loan app for the Philippines owned by Fingertip Finance Corp. Instant loan up to PHP 25,000 for best Big Loan clients. Interest rate as low as 0.33%. C",
+    "icon_url": "https://play-lh.googleusercontent.com/PRCcMdrwdoihyEJ5Lrf8oxaO4T1o1V3BD_vmVIdEr9Y0JkTPcP9L1TLy3kYLyDCah107POBup1OI2KjpI96lfhA",
+    "description": "A repair bill, school supplies, or medical expenses can disrupt your plans. Big Loan is a loan app in the Philippines that lets you apply online from your phone. Enter the amount you need. Once approv",
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
@@ -481,7 +481,7 @@
   },
   {
     "id": "com.paymaya",
-    "name": "Maya: savings, loans, credit",
+    "name": "Maya – savings, loans, cards",
     "developer": "Maya Philippines, Inc.",
     "country_code": "PH",
     "country_name": "菲律宾",
@@ -777,7 +777,7 @@
     "industry_name": "信贷",
     "store": "google_play",
     "store_name": "Google Play",
-    "icon_url": "https://play-lh.googleusercontent.com/FqU7-IczDcX3KCicJS1bNp8WfqPy6S4W3qzgIa0Tp_rj3nrDGmjd29JBNkkNPWTPgtdbwuguPX-VGYEu7P2jeqo",
+    "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecpha9tFzSBQql7o6Zgc77Wkz5gEOHhZNqFjv3JYrA7dpI95EbQMooNYgIxsCxeqG7VVOaXna35nodCKADvyPZlsV3fqNvvA",
     "description": "<b>JULO Kredit Digital adalah aplikasi pinjaman online untuk pinjaman dana tunai, top up e-wallet, cicilan belanja online, hingga bayar berbagai tagihan. Daftar sekali, limit s/d Rp50.000.000 bisa pak",
     "app_store_url": "",
     "chinese_parent": "IDG资本等",
@@ -1841,7 +1841,7 @@
   },
   {
     "id": "com.tiange.emirco",
-    "name": "Emicro Loan",
+    "name": "Emicro i-Financing",
     "developer": "EMICRO SERVICES SDN BHD",
     "country_code": "MY",
     "country_name": "马来西亚",
@@ -13154,7 +13154,7 @@
   {
     "id": "com.deutsche.pnb.cagaran",
     "name": "CreditXpress Plus: Credit Line",
-    "developer": "OPG Capital Holdings",
+    "developer": "OPG CAPITAL HOLDINGS SDN. BHD.",
     "country_code": "MY",
     "country_name": "马来西亚",
     "industry": "credit",
