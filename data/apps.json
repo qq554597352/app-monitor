@@ -16702,5 +16702,37 @@
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
+  },
+  {
+    "id": "com.online.lending.loan.app.peso.pocket.ph",
+    "name": "Peso Pocket PH",
+    "developer": "PRIMA FINTECH INFORMATION TECHNOLOGY CORPORATION",
+    "country_code": "PH",
+    "country_name": "菲律宾",
+    "industry": "credit",
+    "industry_name": "信贷",
+    "store": "google_play",
+    "store_name": "Google Play",
+    "icon_url": "https://play-lh.googleusercontent.com/TcfuDF0Y1hs8O4KrKrrToaoypX_6HEybCrpZgjDzsh5ppaZ_UuRfD4iY4RyBu5ZHPWPRoKWwyYZjPcarjvjCXRI",
+    "description": "<h1>Need cash fast? </h1>\r\nPESO POCKET delivers flexible installment loans in pesos — fully digital, paperless, and designed for Filipinos facing urgent financial needs.\r\nWhether it's a sudden persona",
+    "app_store_url": "",
+    "chinese_parent": "",
+    "parent_relation": ""
+  },
+  {
+    "id": "com.loanmoney.loanbudget.finance.all.loans.manage.expense.calculator",
+    "name": "Loan Money - Loan Calculator",
+    "developer": "Klyvanta Lab",
+    "country_code": "AU",
+    "country_name": "澳大利亚",
+    "industry": "credit",
+    "industry_name": "信贷",
+    "store": "google_play",
+    "store_name": "Google Play",
+    "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphZLreH4af-HU63eqggB-_vzdHDuxZpzlwczyy7858idDha_h0e7UjrRfh_5X7n68Pf-hLeoCdCeRfmQs4lkFCeC42wpU7o5",
+    "description": "Loan Money is an EMI calculator and loan manager. Type in a loan amount, an interest rate and a term, and it shows your monthly installment, the total interest and the full amount you will pay back. Y",
+    "app_store_url": "",
+    "chinese_parent": "",
+    "parent_relation": ""
   }
 ]
