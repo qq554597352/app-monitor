@@ -16794,7 +16794,7 @@
     "store": "google_play",
     "store_name": "Google Play",
     "icon_url": "https://play-lh.googleusercontent.com/QOvN0url7bDTmsGQbHIm4g_HSmx3w_n-It_U7hW63YDLFM6L_l5IXCzYCm34IHlMEKiunr33zladNwHtOeuTXQ",
-    "description": "Aplikasi pinjaman uang daring cepat cair yang berizin dan diawasi OJK\r\n⭐️ ⭐️ ⭐️ ⭐️ ⭐️\r\n\r\nPinjam Gamgpang - Platform pinjaman uang tunai digital dengan LIMIT TINGGI, BUNGA RENDAH, TANPA JAMINAN, adalah",
+    "description": "Aplikasi pinjaman uang daring cepat cair yang berizin dan diawasi OJK\r\n⭐️ ⭐️ ⭐️ ⭐️ ⭐️\r\n\r\nPinjam Gampang - platform pinjaman uang tunai digital dengan LIMIT TINGGI, BUNGA RENDAH, TANPA AGUNAN, adalah a",
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
@@ -16923,6 +16923,22 @@
     "store_name": "Google Play",
     "icon_url": "https://play-lh.googleusercontent.com/kszKPVyTy0azitp2Kv0xnsx8fdahu8omr-M2gtAnVYA5-3jI2Z8sfTuzPp3-wWpDSkTFEJeMjrdCct0QlsZo",
     "description": "Managing multiple loans, credit card balances, online lending debts, or personal utang?\r\n\r\nLayaWise is a private, offline debt tracker and loan payment planner that helps you organize what you owe, pr",
+    "app_store_url": "",
+    "chinese_parent": "",
+    "parent_relation": ""
+  },
+  {
+    "id": "com.fj.loancalc",
+    "name": "Paydown: Loan Payoff Planner",
+    "developer": "Jewels Star - Marble Bubble Raccoon",
+    "country_code": "AU",
+    "country_name": "澳大利亚",
+    "industry": "credit",
+    "industry_name": "信贷",
+    "store": "google_play",
+    "store_name": "Google Play",
+    "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphYdsSH4jExUz0EYOmd77P8VT4QTsgOmMhJ7JLhDDMZqqsWahN8pN6newShotRZSY1l0-qyNmcvSKlxeWdG8nUV9lO8m40U",
+    "description": "Paydown shows the date your loan is paid off and how much sooner you get there when you pay a little extra each month.\r\n\r\nPick a mortgage, car loan or personal loan, set the amount, rate and term with",
     "app_store_url": "",
     "chinese_parent": "",
     "parent_relation": ""
